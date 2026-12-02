@@ -1095,13 +1095,21 @@ a {
   text-transform: uppercase;
 }
 
-.pub-item {
-  padding: 14px 0;
-  border-top: 1px solid var(--ink);
+.boxed-stack {
+  display: grid;
+  gap: 12px;
 }
 
-.pub-item:last-child {
-  padding-bottom: 0;
+.pub-item {
+  padding: 16px;
+  border: var(--border-width) solid var(--ink);
+  background: var(--bg);
+}
+
+.info-box {
+  padding: 16px;
+  border: var(--border-width) solid var(--ink);
+  background: var(--bg);
 }
 
 .pub-title {
@@ -1187,12 +1195,18 @@ a {
   border-top: var(--border-width) solid var(--ink);
 }
 
-.skill-group + .skill-group {
-  margin-top: 14px;
+.skill-group {
+  padding: 14px 16px;
+  border: var(--border-width) solid var(--ink);
+  background: var(--bg);
+}
+
+.skill-group .chip-list {
+  margin-bottom: 0;
 }
 
 .skill-cat {
-  margin: 0 0 8px;
+  margin: 0 0 10px;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -1291,18 +1305,33 @@ a {
 
 .contact-links {
   display: grid;
-  gap: 10px;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
   margin-top: 24px;
-  padding-top: 20px;
-  border-top: var(--border-width) solid var(--ink);
   font-size: 13px;
 }
 
-.demo-form-panel {
+.contact-link-box {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border: var(--border-width) solid var(--ink);
+  background: var(--bg);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .contact-links {
+    grid-template-columns: 1fr;
+  }
+}
+
+.composer-form-panel {
   padding: 36px 28px;
 }
 
-.demo-badge {
+.composer-badge {
   display: inline-block;
   margin-bottom: 14px;
   padding: 6px 10px;
@@ -1354,7 +1383,7 @@ a {
     padding: 24px 20px;
   }
 
-  .demo-form-panel {
+  .composer-form-panel {
     padding: 24px 20px;
   }
 }
@@ -1399,7 +1428,7 @@ a {
   .carousel-controls,
   .card-link,
   .cv-actions,
-  .demo-form-panel,
+  .composer-form-panel,
   .skip-link {
     display: none !important;
   }

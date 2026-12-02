@@ -49,7 +49,7 @@ export function App() {
   const [senderName, setSenderName] = useState('');
   const [senderEmail, setSenderEmail] = useState('');
   const [inquiryMessage, setInquiryMessage] = useState('');
-  const [demoNotice, setDemoNotice] = useState('');
+  const [composeNotice, setComposeNotice] = useState('');
 
   useEffect(() => {
     function handleKeyDown(event: KeyboardEvent) {
@@ -118,7 +118,7 @@ export function App() {
     }
   }
 
-  function handleDemoCompose(event: FormEvent<HTMLFormElement>) {
+  function handleEmailCompose(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const trimmedName = senderName.trim() || 'Hiring Team';
     const trimmedReply = senderEmail.trim() || 'Not provided';
@@ -130,8 +130,8 @@ export function App() {
       `From: ${trimmedName}\nReply-To: ${trimmedReply}\n\n${trimmedBody}`
     );
 
-    setDemoNotice(
-      `Demo composer prepared a local mailto draft for ${PROFILE.email} (no backend form submission was sent).`
+    setComposeNotice(
+      `Opened your mail client with a pre-filled email to ${PROFILE.email}.`
     );
     window.location.href = `mailto:${PROFILE.email}?subject=${subject}&body=${body}`;
   }
@@ -577,67 +577,75 @@ export function App() {
 
               <div className="about-subsection">
                 <h3 className="sub-heading">Publications</h3>
-                {PUBLICATIONS.map((pub) => (
-                  <article key={pub.id} className="pub-item">
-                    <h4 className="pub-title">{pub.title}</h4>
-                    <p className="pub-meta">
-                      {pub.venue} · {pub.date}
-                    </p>
-                    <a
-                      href={pub.doiUrl}
-                      target="_blank"
-                      rel="noreferrer noopener"
-                      className="inline-link"
-                    >
-                      DOI: {pub.doiLabel} &rarr;
-                    </a>
-                  </article>
-                ))}
+                <div className="boxed-stack">
+                  {PUBLICATIONS.map((pub) => (
+                    <article key={pub.id} className="pub-item">
+                      <h4 className="pub-title">{pub.title}</h4>
+                      <p className="pub-meta">
+                        {pub.venue} · {pub.date}
+                      </p>
+                      <a
+                        href={pub.doiUrl}
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        className="inline-link"
+                      >
+                        DOI: {pub.doiLabel} &rarr;
+                      </a>
+                    </article>
+                  ))}
+                </div>
               </div>
 
               <div className="about-subsection">
                 <h3 className="sub-heading">Additional Activities</h3>
-                {ACTIVITIES.map((act) => (
-                  <article key={act.id} className="pub-item">
-                    <h4 className="pub-title">{act.title}</h4>
-                    <p className="pub-meta">{act.organizer}</p>
-                    <p className="case-block-text">{act.detail}</p>
-                  </article>
-                ))}
+                <div className="boxed-stack">
+                  {ACTIVITIES.map((act) => (
+                    <article key={act.id} className="pub-item">
+                      <h4 className="pub-title">{act.title}</h4>
+                      <p className="pub-meta">{act.organizer}</p>
+                      <p className="case-block-text">{act.detail}</p>
+                    </article>
+                  ))}
+                </div>
               </div>
             </div>
 
             <div className="skills-matrix">
               <div className="skills-tier">
                 <h3 className="sub-heading">Hands-on Experience (Standard Chartered Bank)</h3>
-                {HANDS_ON_SKILLS.map((group) => (
-                  <div key={group.category} className="skill-group">
-                    <h4 className="skill-cat">{group.category}</h4>
-                    <ul className="chip-list">
-                      {group.items.map((item) => (
-                        <li key={item} className="chip">
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
+                <div className="boxed-stack">
+                  {HANDS_ON_SKILLS.map((group) => (
+                    <div key={group.category} className="skill-group">
+                      <h4 className="skill-cat">{group.category}</h4>
+                      <ul className="chip-list">
+                        {group.items.map((item) => (
+                          <li key={item} className="chip">
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
               </div>
 
               <div className="skills-tier">
                 <h3 className="sub-heading">Core Knowledge &amp; Fundamentals</h3>
-                {CORE_FUNDAMENTALS.map((group) => (
-                  <div key={group.category} className="skill-group">
-                    <h4 className="skill-cat">{group.category}</h4>
-                    <ul className="chip-list">
-                      {group.items.map((item) => (
-                        <li key={item} className="chip">
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
+                <div className="boxed-stack">
+                  {CORE_FUNDAMENTALS.map((group) => (
+                    <div key={group.category} className="skill-group">
+                      <h4 className="skill-cat">{group.category}</h4>
+                      <ul className="chip-list">
+                        {group.items.map((item) => (
+                          <li key={item} className="chip">
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
@@ -658,12 +666,12 @@ export function App() {
             <div className="hiring-panel">
               <h3 className="sub-heading">Role Interests &amp; Location</h3>
               <dl className="case-dl">
-                <div>
+                <div className="info-box">
                   <dt className="case-block-label">Audience &amp; Role Focus</dt>
                   <dd className="case-block-text">{PROFILE.hiringEssentials.audienceFocus}</dd>
                 </div>
 
-                <div>
+                <div className="info-box">
                   <dt className="case-block-label">Technical Interests</dt>
                   <dd className="case-block-text">
                     <ul className="case-bullets">
@@ -674,7 +682,7 @@ export function App() {
                   </dd>
                 </div>
 
-                <div>
+                <div className="info-box">
                   <dt className="case-block-label">Location &amp; Remote Status</dt>
                   <dd className="case-block-text">{PROFILE.hiringEssentials.locationPreference}</dd>
                 </div>
@@ -752,14 +760,14 @@ export function App() {
               </div>
 
               <div className="contact-links">
-                <div>
-                  <strong>Email:</strong>{' '}
+                <div className="contact-link-box">
+                  <span className="case-block-label">Email</span>
                   <a href={`mailto:${PROFILE.email}`} className="inline-link">
                     {PROFILE.email}
                   </a>
                 </div>
-                <div>
-                  <strong>LinkedIn:</strong>{' '}
+                <div className="contact-link-box">
+                  <span className="case-block-label">LinkedIn</span>
                   <a
                     href={PROFILE.linkedinUrl}
                     target="_blank"
@@ -769,21 +777,23 @@ export function App() {
                     {PROFILE.linkedinDisplay}
                   </a>
                 </div>
-                <div>
-                  <strong>Phone:</strong> {PROFILE.phone}
+                <div className="contact-link-box">
+                  <span className="case-block-label">Phone</span>
+                  <span>{PROFILE.phone}</span>
                 </div>
-                <div>
-                  <strong>Location:</strong> {PROFILE.location}
+                <div className="contact-link-box">
+                  <span className="case-block-label">Location</span>
+                  <span>{PROFILE.location}</span>
                 </div>
               </div>
             </div>
 
-            <div className="demo-form-panel">
-              <span className="demo-badge">
-                DEMO COMPOSER — OPENS LOCAL MAIL CLIENT; NO SERVER SUBMISSION
+            <div className="composer-form-panel">
+              <span className="composer-badge">
+                EMAIL COMPOSER — OPENS YOUR MAIL CLIENT TO SEND
               </span>
 
-              <form className="form-grid" onSubmit={handleDemoCompose}>
+              <form className="form-grid" onSubmit={handleEmailCompose}>
                 <div>
                   <label htmlFor="contact-name" className="field-label">
                     Your Name / Team
@@ -827,12 +837,12 @@ export function App() {
 
                 <div>
                   <button type="submit" className="btn-secondary">
-                    Draft Email Locally (Demo) &rarr;
+                    Compose &amp; Send Email &rarr;
                   </button>
                 </div>
 
                 <div role="status" aria-live="polite">
-                  {demoNotice ? <p className="status-banner">{demoNotice}</p> : null}
+                  {composeNotice ? <p className="status-banner">{composeNotice}</p> : null}
                 </div>
               </form>
             </div>
