@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Talking Fingers Indian Sign Language recognition pipeline diagram showing gesture input, skin segmentation and HOG extraction, TensorFlow Lite CNN inference, and multilingual text or speech output">
+  <rect width="640" height="300" fill="#FAFAFA" />
+  <rect x="2" y="2" width="636" height="296" fill="none" stroke="#000000" stroke-width="2" />
+
+  <rect x="2" y="2" width="636" height="34" fill="#000000" />
+  <text x="16" y="23" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">FIG 05 // TALKING FINGERS — ISL RECOGNITION (CNN + TFLITE)</text>
+
+  <!-- Step 1 -->
+  <rect x="20" y="58" width="130" height="106" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <rect x="20" y="58" width="130" height="24" fill="#000000" />
+  <text x="28" y="74" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">01 // INPUT</text>
+  <text x="28" y="102" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">Indian Sign</text>
+  <text x="28" y="119" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">Language (ISL)</text>
+  <text x="28" y="136" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">Static &amp; Dynamic</text>
+
+  <line x1="150" y1="111" x2="168" y2="111" stroke="#000000" stroke-width="2" />
+  <polygon points="164,106 172,111 164,116" fill="#000000" />
+
+  <!-- Step 2 -->
+  <rect x="172" y="58" width="136" height="106" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <rect x="172" y="58" width="136" height="24" fill="#000000" />
+  <text x="180" y="74" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">02 // VISION</text>
+  <text x="180" y="102" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">Skin Color</text>
+  <text x="180" y="119" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">Segmentation +</text>
+  <text x="180" y="136" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">HOG Features</text>
+
+  <line x1="308" y1="111" x2="326" y2="111" stroke="#000000" stroke-width="2" />
+  <polygon points="322,106 330,111 322,116" fill="#000000" />
+
+  <!-- Step 3 -->
+  <rect x="330" y="58" width="134" height="106" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <rect x="330" y="58" width="134" height="24" fill="#000000" />
+  <text x="338" y="74" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">03 // TFLITE</text>
+  <text x="338" y="102" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">Optimized CNN</text>
+  <text x="338" y="119" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">On-Device</text>
+  <text x="338" y="136" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">Real-Time Run</text>
+
+  <line x1="464" y1="111" x2="482" y2="111" stroke="#000000" stroke-width="2" />
+  <polygon points="478,106 486,111 478,116" fill="#000000" />
+
+  <!-- Step 4 Accent -->
+  <rect x="486" y="58" width="134" height="106" fill="#FF3B1F" stroke="#000000" stroke-width="2" />
+  <text x="496" y="78" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="800">04 // OUTPUT</text>
+  <text x="496" y="105" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="700">Text &amp; Speech</text>
+  <text x="496" y="124" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="700">Multilingual</text>
+  <text x="496" y="143" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">Assistive HCI</text>
+
+  <!-- Context strip -->
+  <rect x="20" y="186" width="600" height="58" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <text x="32" y="207" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">ASSISTIVE ACCESSIBILITY GOAL</text>
+  <text x="32" y="227" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Android Studio · Varying-Lighting Robustness via Skin Segmentation &amp; HOG</text>
+
+  <text x="20" y="276" fill="#000000" opacity="0.7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10">RECOGNITION PIPELINE · B.E. CSE FINAL YEAR PROJECT</text>
+</svg>

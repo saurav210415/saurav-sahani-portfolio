@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Archivane Android architecture diagram showing CameraX capture, perspective warp and PDF/DOCX engines, Room persistence, and Firebase AI Logic Gemini integration">
+  <rect width="640" height="300" fill="#FAFAFA" />
+  <rect x="2" y="2" width="636" height="296" fill="none" stroke="#000000" stroke-width="2" />
+
+  <rect x="2" y="2" width="636" height="34" fill="#000000" />
+  <text x="16" y="23" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">FIG 04 // ARCHIVANE — KOTLIN &amp; JETPACK COMPOSE ARCHITECTURE</text>
+
+  <!-- Capture & CV -->
+  <rect x="20" y="54" width="184" height="104" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <rect x="20" y="54" width="184" height="24" fill="#000000" />
+  <text x="30" y="70" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">01 // CAMERAX + CV</text>
+  <text x="30" y="95" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">Document / Book / ID Card</text>
+  <text x="30" y="113" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">CLAHE + Canny + Spine</text>
+  <text x="30" y="131" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">4-Point Warp + Loupe</text>
+  <text x="30" y="149" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">Adaptive Calibration</text>
+
+  <line x1="204" y1="106" x2="224" y2="106" stroke="#000000" stroke-width="2" />
+  <polygon points="220,101 228,106 220,111" fill="#000000" />
+
+  <!-- Local Engines & Persistence -->
+  <rect x="228" y="54" width="184" height="104" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <rect x="228" y="54" width="184" height="24" fill="#000000" />
+  <text x="238" y="70" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">02 // OFFLINE ENGINES</text>
+  <text x="238" y="95" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">ISO PDF 1.4 + RC4-128</text>
+  <text x="238" y="113" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">OOXML .docx / .doc Parser</text>
+  <text x="238" y="131" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">8 Doc Tools (Merge/Sign)</text>
+  <text x="238" y="149" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">Room v5 + DataStore</text>
+
+  <line x1="412" y1="106" x2="432" y2="106" stroke="#000000" stroke-width="2" />
+  <polygon points="428,101 436,106 428,111" fill="#000000" />
+
+  <!-- AI & Sync -->
+  <rect x="436" y="54" width="184" height="104" fill="#FF3B1F" stroke="#000000" stroke-width="2" />
+  <text x="446" y="72" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="800">03 // GEMINI + SYNC</text>
+  <text x="446" y="95" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">Firebase AI Logic</text>
+  <text x="446" y="113" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">AI Doc Chat &amp; OCR</text>
+  <text x="446" y="131" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">Structured AI .docx</text>
+  <text x="446" y="149" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">Firestore Calibration</text>
+
+  <!-- Navigation & Intents Strip -->
+  <rect x="20" y="176" width="600" height="68" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <text x="32" y="198" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">SINGLE-TASK MVVM NAVIGATION &amp; STORAGE COMPLIANCE</text>
+  <text x="32" y="218" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Tabs: Home | Viewer | Scan | Doc Tools | AI Doc Chat</text>
+  <text x="32" y="234" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">ACTION_VIEW / ACTION_SEND (.pdf, .docx, .doc) · Photo Picker · SAF · MediaStore</text>
+
+  <text x="20" y="276" fill="#000000" opacity="0.7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10">SYSTEM ARCHITECTURE · PERSONAL ANDROID &amp; AI PROJECT · NOVEMBER 2026</text>
+</svg>

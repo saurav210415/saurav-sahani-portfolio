@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Payment Initiation System architecture diagram showing React.js UI, Spring Boot REST API, Oracle SQL, and Maker-Checker-Approver workflow">
+  <rect width="640" height="300" fill="#FAFAFA" />
+  <rect x="2" y="2" width="636" height="296" fill="none" stroke="#000000" stroke-width="2" />
+
+  <!-- Top Strip -->
+  <rect x="2" y="2" width="636" height="34" fill="#000000" />
+  <text x="16" y="23" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">FIG 01 // PAYMENT INITIATION SYSTEM (TEAM ANTLER · 92.50 SCORE)</text>
+
+  <!-- RBAC Row -->
+  <rect x="20" y="54" width="176" height="44" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <text x="32" y="73" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">ROLE 01</text>
+  <text x="32" y="89" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="800">MAKER (INITIATE)</text>
+
+  <line x1="196" y1="76" x2="232" y2="76" stroke="#000000" stroke-width="2" />
+  <polygon points="228,71 236,76 228,81" fill="#000000" />
+
+  <rect x="236" y="54" width="176" height="44" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <text x="248" y="73" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">ROLE 02</text>
+  <text x="248" y="89" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="800">CHECKER (VERIFY)</text>
+
+  <line x1="412" y1="76" x2="444" y2="76" stroke="#000000" stroke-width="2" />
+  <polygon points="440,71 448,76 440,81" fill="#000000" />
+
+  <rect x="448" y="54" width="172" height="44" fill="#FF3B1F" stroke="#000000" stroke-width="2" />
+  <text x="460" y="73" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">ROLE 03</text>
+  <text x="460" y="89" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="800">APPROVER (RELEASE)</text>
+
+  <!-- Vertical connector -->
+  <line x1="320" y1="98" x2="320" y2="132" stroke="#000000" stroke-width="2" />
+  <line x1="110" y1="132" x2="530" y2="132" stroke="#000000" stroke-width="2" />
+  <line x1="110" y1="132" x2="110" y2="148" stroke="#000000" stroke-width="2" />
+  <line x1="320" y1="132" x2="320" y2="148" stroke="#000000" stroke-width="2" />
+  <line x1="530" y1="132" x2="530" y2="148" stroke="#000000" stroke-width="2" />
+
+  <!-- Three Layers -->
+  <rect x="20" y="148" width="180" height="96" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <rect x="20" y="148" width="180" height="24" fill="#000000" />
+  <text x="30" y="164" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">REACT.JS UI LAYER</text>
+  <text x="30" y="189" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Dashboard &amp; Auth</text>
+  <text x="30" y="207" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">FX Details &amp; Profile</text>
+  <text x="30" y="225" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Notifications</text>
+
+  <rect x="230" y="148" width="180" height="96" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <rect x="230" y="148" width="180" height="24" fill="#000000" />
+  <text x="240" y="164" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">SPRING BOOT REST API</text>
+  <text x="240" y="189" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Payments &amp; Payroll</text>
+  <text x="240" y="207" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Approvals &amp; Users</text>
+  <text x="240" y="225" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Postman Tested</text>
+
+  <rect x="440" y="148" width="180" height="96" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
+  <rect x="440" y="148" width="180" height="24" fill="#000000" />
+  <text x="450" y="164" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">ORACLE SQL DATA</text>
+  <text x="450" y="189" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Transactions &amp; FX</text>
+  <text x="450" y="207" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Accounts &amp; RBAC</text>
+  <text x="450" y="225" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">UI-DB Mapping</text>
+
+  <!-- Footer Note -->
+  <text x="20" y="276" fill="#000000" opacity="0.7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10">SYSTEM ARCHITECTURE · 5-MEMBER AGILE APPRENTICESHIP PROJECT · RANKED 1ST OF 6 TEAMS</text>
+</svg>
