@@ -577,75 +577,67 @@ export function App() {
 
               <div className="about-subsection">
                 <h3 className="sub-heading">Publications</h3>
-                <div className="boxed-stack">
-                  {PUBLICATIONS.map((pub) => (
-                    <article key={pub.id} className="pub-item">
-                      <h4 className="pub-title">{pub.title}</h4>
-                      <p className="pub-meta">
-                        {pub.venue} · {pub.date}
-                      </p>
-                      <a
-                        href={pub.doiUrl}
-                        target="_blank"
-                        rel="noreferrer noopener"
-                        className="inline-link"
-                      >
-                        DOI: {pub.doiLabel} &rarr;
-                      </a>
-                    </article>
-                  ))}
-                </div>
+                {PUBLICATIONS.map((pub) => (
+                  <article key={pub.id} className="pub-item">
+                    <h4 className="pub-title">{pub.title}</h4>
+                    <p className="pub-meta">
+                      {pub.venue} · {pub.date}
+                    </p>
+                    <a
+                      href={pub.doiUrl}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="inline-link"
+                    >
+                      DOI: {pub.doiLabel} &rarr;
+                    </a>
+                  </article>
+                ))}
               </div>
 
               <div className="about-subsection">
                 <h3 className="sub-heading">Additional Activities</h3>
-                <div className="boxed-stack">
-                  {ACTIVITIES.map((act) => (
-                    <article key={act.id} className="pub-item">
-                      <h4 className="pub-title">{act.title}</h4>
-                      <p className="pub-meta">{act.organizer}</p>
-                      <p className="case-block-text">{act.detail}</p>
-                    </article>
-                  ))}
-                </div>
+                {ACTIVITIES.map((act) => (
+                  <article key={act.id} className="pub-item">
+                    <h4 className="pub-title">{act.title}</h4>
+                    <p className="pub-meta">{act.organizer}</p>
+                    <p className="case-block-text">{act.detail}</p>
+                  </article>
+                ))}
               </div>
             </div>
 
             <div className="skills-matrix">
               <div className="skills-tier">
                 <h3 className="sub-heading">Hands-on Experience (Standard Chartered Bank)</h3>
-                <div className="boxed-stack">
-                  {HANDS_ON_SKILLS.map((group) => (
-                    <div key={group.category} className="skill-group">
-                      <h4 className="skill-cat">{group.category}</h4>
-                      <ul className="chip-list">
-                        {group.items.map((item) => (
-                          <li key={item} className="chip">
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
+                {HANDS_ON_SKILLS.map((group) => (
+                  <div key={group.category} className="skill-group">
+                    <h4 className="skill-cat">{group.category}</h4>
+                    <ul className="chip-list">
+                      {group.items.map((item) => (
+                        <li key={item} className="chip">
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
               </div>
 
               <div className="skills-tier">
                 <h3 className="sub-heading">Core Knowledge &amp; Fundamentals</h3>
-                <div className="boxed-stack">
-                  {CORE_FUNDAMENTALS.map((group) => (
-                    <div key={group.category} className="skill-group">
-                      <h4 className="skill-cat">{group.category}</h4>
-                      <ul className="chip-list">
-                        {group.items.map((item) => (
-                          <li key={item} className="chip">
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
+                {CORE_FUNDAMENTALS.map((group) => (
+                  <div key={group.category} className="skill-group">
+                    <h4 className="skill-cat">{group.category}</h4>
+                    <ul className="chip-list">
+                      {group.items.map((item) => (
+                        <li key={item} className="chip">
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -666,12 +658,12 @@ export function App() {
             <div className="hiring-panel">
               <h3 className="sub-heading">Role Interests &amp; Location</h3>
               <dl className="case-dl">
-                <div className="info-box">
+                <div>
                   <dt className="case-block-label">Audience &amp; Role Focus</dt>
                   <dd className="case-block-text">{PROFILE.hiringEssentials.audienceFocus}</dd>
                 </div>
 
-                <div className="info-box">
+                <div>
                   <dt className="case-block-label">Technical Interests</dt>
                   <dd className="case-block-text">
                     <ul className="case-bullets">
@@ -682,7 +674,7 @@ export function App() {
                   </dd>
                 </div>
 
-                <div className="info-box">
+                <div>
                   <dt className="case-block-label">Location &amp; Remote Status</dt>
                   <dd className="case-block-text">{PROFILE.hiringEssentials.locationPreference}</dd>
                 </div>

@@ -1095,21 +1095,13 @@ a {
   text-transform: uppercase;
 }
 
-.boxed-stack {
-  display: grid;
-  gap: 12px;
-}
-
 .pub-item {
-  padding: 16px;
-  border: var(--border-width) solid var(--ink);
-  background: var(--bg);
+  padding: 14px 0;
+  border-top: 1px solid var(--ink);
 }
 
-.info-box {
-  padding: 16px;
-  border: var(--border-width) solid var(--ink);
-  background: var(--bg);
+.pub-item:last-child {
+  padding-bottom: 0;
 }
 
 .pub-title {
@@ -1195,18 +1187,12 @@ a {
   border-top: var(--border-width) solid var(--ink);
 }
 
-.skill-group {
-  padding: 14px 16px;
-  border: var(--border-width) solid var(--ink);
-  background: var(--bg);
-}
-
-.skill-group .chip-list {
-  margin-bottom: 0;
+.skill-group + .skill-group {
+  margin-top: 14px;
 }
 
 .skill-cat {
-  margin: 0 0 10px;
+  margin: 0 0 8px;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
