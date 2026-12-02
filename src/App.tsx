@@ -694,14 +694,14 @@ export function App() {
                 <div className="cv-actions">
                   {/* Replace public/Saurav_Sahani_Resume.pdf locally to update the hosted resume file */}
                   <a
-                    href="./Saurav_Sahani_Resume.pdf"
+                    href="./Saurav_Sahani_Resume_Dec.pdf"
                     download="Saurav_Sahani_Resume.pdf"
                     className="btn-primary"
                   >
                     Download Resume (PDF) &darr;
                   </a>
                   <a
-                    href="./Saurav_Sahani_Resume.pdf"
+                    href="./Saurav_Sahani_Resume_Dec.pdf"
                     target="_blank"
                     rel="noreferrer noopener"
                     className="btn-secondary"
