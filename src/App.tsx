@@ -561,21 +561,6 @@ export function App() {
               ))}
 
               <div className="credential-box">
-                <h4 className="case-block-label">Academic &amp; Role Credentials</h4>
-                <ul className="case-bullets">
-                  <li>
-                    {PROFILE.education.degree} — {PROFILE.education.institution} (CGPA:{' '}
-                    {PROFILE.education.cgpa}, {PROFILE.education.period})
-                  </li>
-                  <li>
-                    Apprentice - Technology (1 Year: July 2025 – July 2026) — Standard Chartered
-                    Bank GBS Bengaluru
-                  </li>
-                  <li>2 Peer-Reviewed / Indexed Review Papers (IEEE ICAIT 2024 &amp; IJRASET 2024)</li>
-                </ul>
-              </div>
-
-              <div className="about-subsection">
                 <h3 className="sub-heading">Publications</h3>
                 {PUBLICATIONS.map((pub) => (
                   <article key={pub.id} className="pub-item">
@@ -595,7 +580,7 @@ export function App() {
                 ))}
               </div>
 
-              <div className="about-subsection">
+              <div className="credential-box">
                 <h3 className="sub-heading">Additional Activities</h3>
                 {ACTIVITIES.map((act) => (
                   <article key={act.id} className="pub-item">
