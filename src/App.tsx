@@ -49,7 +49,7 @@ export function App() {
   const [senderName, setSenderName] = useState('');
   const [senderEmail, setSenderEmail] = useState('');
   const [inquiryMessage, setInquiryMessage] = useState('');
-  const [composeNotice, setComposeNotice] = useState('');
+  const [demoNotice, setDemoNotice] = useState('');
 
   useEffect(() => {
     function handleKeyDown(event: KeyboardEvent) {
@@ -118,7 +118,7 @@ export function App() {
     }
   }
 
-  function handleEmailCompose(event: FormEvent<HTMLFormElement>) {
+  function handleDemoCompose(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const trimmedName = senderName.trim() || 'Hiring Team';
     const trimmedReply = senderEmail.trim() || 'Not provided';
@@ -130,8 +130,8 @@ export function App() {
       `From: ${trimmedName}\nReply-To: ${trimmedReply}\n\n${trimmedBody}`
     );
 
-    setComposeNotice(
-      `Opened your mail client with a pre-filled email to ${PROFILE.email}.`
+    setDemoNotice(
+      `Email draft opened for ${PROFILE.email} in your mail client.`
     );
     window.location.href = `mailto:${PROFILE.email}?subject=${subject}&body=${body}`;
   }
@@ -752,14 +752,14 @@ export function App() {
               </div>
 
               <div className="contact-links">
-                <div className="contact-link-box">
-                  <span className="case-block-label">Email</span>
+                <div>
+                  <strong>Email:</strong>{' '}
                   <a href={`mailto:${PROFILE.email}`} className="inline-link">
                     {PROFILE.email}
                   </a>
                 </div>
-                <div className="contact-link-box">
-                  <span className="case-block-label">LinkedIn</span>
+                <div>
+                  <strong>LinkedIn:</strong>{' '}
                   <a
                     href={PROFILE.linkedinUrl}
                     target="_blank"
@@ -769,23 +769,21 @@ export function App() {
                     {PROFILE.linkedinDisplay}
                   </a>
                 </div>
-                <div className="contact-link-box">
-                  <span className="case-block-label">Phone</span>
-                  <span>{PROFILE.phone}</span>
+                <div>
+                  <strong>Phone:</strong> {PROFILE.phone}
                 </div>
-                <div className="contact-link-box">
-                  <span className="case-block-label">Location</span>
-                  <span>{PROFILE.location}</span>
+                <div>
+                  <strong>Location:</strong> {PROFILE.location}
                 </div>
               </div>
             </div>
 
-            <div className="composer-form-panel">
-              <span className="composer-badge">
-                EMAIL COMPOSER — OPENS YOUR MAIL CLIENT TO SEND
+            <div className="demo-form-panel">
+              <span className="demo-badge">
+                DIRECT EMAIL COMPOSER — OPENS YOUR MAIL CLIENT
               </span>
 
-              <form className="form-grid" onSubmit={handleEmailCompose}>
+              <form className="form-grid" onSubmit={handleDemoCompose}>
                 <div>
                   <label htmlFor="contact-name" className="field-label">
                     Your Name / Team
@@ -829,12 +827,12 @@ export function App() {
 
                 <div>
                   <button type="submit" className="btn-secondary">
-                    Compose &amp; Send Email &rarr;
+                    Compose Email &rarr;
                   </button>
                 </div>
 
                 <div role="status" aria-live="polite">
-                  {composeNotice ? <p className="status-banner">{composeNotice}</p> : null}
+                  {demoNotice ? <p className="status-banner">{demoNotice}</p> : null}
                 </div>
               </form>
             </div>
