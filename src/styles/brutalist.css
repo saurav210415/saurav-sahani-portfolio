@@ -1,11 +1,11 @@
 :root {
-  --backdrop: #f0eee9;
-  --bg: #fafafa;
-  --ink: #000000;
-  --ink-muted: rgba(0, 0, 0, 0.65);
-  --accent: #ff3b1f;
-  --accent-ink-large: #fafafa;
-  --accent-ink-small: #000000;
+  --backdrop: #e8e3d7;
+  --bg: #f4f1ea;
+  --ink: #132a13;
+  --ink-muted: rgba(19, 42, 19, 0.72);
+  --accent: #2d6a4f;
+  --accent-ink-large: #f4f1ea;
+  --accent-ink-small: #f4f1ea;
   --border-width: 2px;
   --font-mono: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
@@ -421,10 +421,6 @@ a {
   margin: 20px 0;
 }
 
-.kpi-cell.is-accent .kpi-value {
-  color: var(--accent-ink-large);
-}
-
 .hero-exp-title {
   margin: 16px 0 12px;
   font-size: clamp(1.45rem, 2.15vw, 2.35rem);
@@ -432,10 +428,6 @@ a {
   line-height: 1.05;
   letter-spacing: -0.03em;
   text-transform: uppercase;
-}
-
-.kpi-cell.is-accent .hero-exp-title {
-  color: var(--accent-ink-large);
 }
 
 .hero-exp-summary {
@@ -451,6 +443,14 @@ a {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink);
+}
+
+.kpi-cell.is-accent .kpi-label,
+.kpi-cell.is-accent .kpi-value,
+.kpi-cell.is-accent .hero-exp-title,
+.kpi-cell.is-accent .hero-exp-summary,
+.kpi-cell.is-accent .kpi-sublabel {
+  color: var(--accent-ink-large);
 }
 
 @media (max-width: 960px) {
@@ -1410,8 +1410,8 @@ a {
   }
 
   .section-header-strip {
-    background: #000000 !important;
-    color: #ffffff !important;
+    background: #132a13 !important;
+    color: #f4f1ea !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }

@@ -1,55 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Automated Kubernetes and HAProxy Audit Toolkit pipeline diagram showing 95% reduction from 2 hours to under 6 minutes">
-  <rect width="640" height="300" fill="#FAFAFA" />
-  <rect x="2" y="2" width="636" height="296" fill="none" stroke="#000000" stroke-width="2" />
+  <rect width="640" height="300" fill="#F4F1EA" />
+  <rect x="2" y="2" width="636" height="296" fill="none" stroke="#132A13" stroke-width="2" />
 
-  <rect x="2" y="2" width="636" height="34" fill="#000000" />
-  <text x="16" y="23" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">FIG 02 // PYTHON K8S &amp; HAPROXY AUDIT TOOLKIT (20+ S2B APPS)</text>
+  <rect x="2" y="2" width="636" height="34" fill="#132A13" />
+  <text x="16" y="23" fill="#F4F1EA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">FIG 02 // PYTHON K8S &amp; HAPROXY AUDIT TOOLKIT (20+ S2B APPS)</text>
 
   <!-- Step 1 -->
-  <rect x="20" y="58" width="130" height="106" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
-  <rect x="20" y="58" width="130" height="24" fill="#000000" />
-  <text x="28" y="74" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">01 // AUTH &amp; ENV</text>
-  <text x="28" y="102" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Credential</text>
-  <text x="28" y="119" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Handling &amp;</text>
-  <text x="28" y="136" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Dev/Test Detect</text>
+  <rect x="20" y="58" width="130" height="106" fill="#F4F1EA" stroke="#132A13" stroke-width="2" />
+  <rect x="20" y="58" width="130" height="24" fill="#132A13" />
+  <text x="28" y="74" fill="#F4F1EA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">01 // AUTH &amp; ENV</text>
+  <text x="28" y="102" fill="#132A13" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Credential</text>
+  <text x="28" y="119" fill="#132A13" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Handling &amp;</text>
+  <text x="28" y="136" fill="#132A13" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Dev/Test Detect</text>
 
-  <line x1="150" y1="111" x2="168" y2="111" stroke="#000000" stroke-width="2" />
-  <polygon points="164,106 172,111 164,116" fill="#000000" />
+  <line x1="150" y1="111" x2="168" y2="111" stroke="#132A13" stroke-width="2" />
+  <polygon points="164,106 172,111 164,116" fill="#132A13" />
 
   <!-- Step 2 -->
-  <rect x="172" y="58" width="134" height="106" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
-  <rect x="172" y="58" width="134" height="24" fill="#000000" />
-  <text x="180" y="74" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">02 // KUBECTL</text>
-  <text x="180" y="102" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Deployments</text>
-  <text x="180" y="119" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Ingresses</text>
-  <text x="180" y="136" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">HAProxy &amp; Maps</text>
+  <rect x="172" y="58" width="134" height="106" fill="#F4F1EA" stroke="#132A13" stroke-width="2" />
+  <rect x="172" y="58" width="134" height="24" fill="#132A13" />
+  <text x="180" y="74" fill="#F4F1EA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">02 // KUBECTL</text>
+  <text x="180" y="102" fill="#132A13" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Deployments</text>
+  <text x="180" y="119" fill="#132A13" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Ingresses</text>
+  <text x="180" y="136" fill="#132A13" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">HAProxy &amp; Maps</text>
 
-  <line x1="306" y1="111" x2="324" y2="111" stroke="#000000" stroke-width="2" />
-  <polygon points="320,106 328,111 320,116" fill="#000000" />
+  <line x1="306" y1="111" x2="324" y2="111" stroke="#132A13" stroke-width="2" />
+  <polygon points="320,106 328,111 320,116" fill="#132A13" />
 
   <!-- Step 3 -->
-  <rect x="328" y="58" width="132" height="106" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
-  <rect x="328" y="58" width="132" height="24" fill="#000000" />
-  <text x="336" y="74" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">03 // REPORT</text>
-  <text x="336" y="102" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Multi-Sheet</text>
-  <text x="336" y="119" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Structured</text>
-  <text x="336" y="136" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Excel Output</text>
+  <rect x="328" y="58" width="132" height="106" fill="#F4F1EA" stroke="#132A13" stroke-width="2" />
+  <rect x="328" y="58" width="132" height="24" fill="#132A13" />
+  <text x="336" y="74" fill="#F4F1EA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">03 // REPORT</text>
+  <text x="336" y="102" fill="#132A13" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Multi-Sheet</text>
+  <text x="336" y="119" fill="#132A13" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Structured</text>
+  <text x="336" y="136" fill="#132A13" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Excel Output</text>
 
-  <line x1="460" y1="111" x2="478" y2="111" stroke="#000000" stroke-width="2" />
-  <polygon points="474,106 482,111 474,116" fill="#000000" />
+  <line x1="460" y1="111" x2="478" y2="111" stroke="#132A13" stroke-width="2" />
+  <polygon points="474,106 482,111 474,116" fill="#132A13" />
 
   <!-- Outcome Accent Block -->
-  <rect x="482" y="58" width="138" height="106" fill="#FF3B1F" stroke="#000000" stroke-width="2" />
-  <text x="494" y="80" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="800">CYCLE TIME</text>
-  <text x="494" y="116" fill="#FAFAFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="26" font-weight="800">-95%</text>
-  <text x="494" y="142" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">2 HRS -&gt; &lt;6 MIN</text>
+  <rect x="482" y="58" width="138" height="106" fill="#2D6A4F" stroke="#132A13" stroke-width="2" />
+  <text x="494" y="80" fill="#F4F1EA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="800">CYCLE TIME</text>
+  <text x="494" y="116" fill="#F4F1EA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="26" font-weight="800">-95%</text>
+  <text x="494" y="142" fill="#F4F1EA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">2 HRS -&gt; &lt;6 MIN</text>
 
   <!-- Comparison Bar -->
-  <rect x="20" y="190" width="600" height="58" fill="#FAFAFA" stroke="#000000" stroke-width="2" />
-  <text x="32" y="211" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">BEFORE (MANUAL): 120 MIN</text>
-  <rect x="210" y="200" width="390" height="14" fill="#000000" />
-  <text x="32" y="236" fill="#000000" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">AFTER (PYTHON):  &lt;6 MIN</text>
-  <rect x="210" y="224" width="20" height="14" fill="#FF3B1F" stroke="#000000" stroke-width="1" />
+  <rect x="20" y="190" width="600" height="58" fill="#F4F1EA" stroke="#132A13" stroke-width="2" />
+  <text x="32" y="211" fill="#132A13" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">BEFORE (MANUAL): 120 MIN</text>
+  <rect x="210" y="200" width="390" height="14" fill="#132A13" />
+  <text x="32" y="236" fill="#132A13" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="700">AFTER (PYTHON):  &lt;6 MIN</text>
+  <rect x="210" y="224" width="20" height="14" fill="#2D6A4F" stroke="#132A13" stroke-width="1" />
 
-  <text x="20" y="276" fill="#000000" opacity="0.7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10">AUTOMATION PIPELINE · ENTERPRISE HAPROXY MIGRATION PROGRAM</text>
+  <text x="20" y="276" fill="#132A13" opacity="0.72" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10">AUTOMATION PIPELINE · ENTERPRISE HAPROXY MIGRATION PROGRAM</text>
 </svg>
