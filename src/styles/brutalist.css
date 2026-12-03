@@ -1291,33 +1291,18 @@ a {
 
 .contact-links {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 10px;
   margin-top: 24px;
+  padding-top: 20px;
+  border-top: var(--border-width) solid var(--ink);
   font-size: 13px;
 }
 
-.contact-link-box {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 14px 16px;
-  border: var(--border-width) solid var(--ink);
-  background: var(--bg);
-  overflow-wrap: anywhere;
-}
-
-@media (max-width: 600px) {
-  .contact-links {
-    grid-template-columns: 1fr;
-  }
-}
-
-.composer-form-panel {
+.demo-form-panel {
   padding: 36px 28px;
 }
 
-.composer-badge {
+.demo-badge {
   display: inline-block;
   margin-bottom: 14px;
   padding: 6px 10px;
@@ -1369,7 +1354,7 @@ a {
     padding: 24px 20px;
   }
 
-  .composer-form-panel {
+  .demo-form-panel {
     padding: 24px 20px;
   }
 }
@@ -1414,7 +1399,7 @@ a {
   .carousel-controls,
   .card-link,
   .cv-actions,
-  .composer-form-panel,
+  .demo-form-panel,
   .skip-link {
     display: none !important;
   }
