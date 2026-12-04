@@ -1072,6 +1072,23 @@ a {
   }
 }
 
+.exp-letter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 28px;
+  border-top: var(--border-width) solid var(--ink);
+  background: var(--bg);
+}
+
+@media (max-width: 900px) {
+  .exp-letter-bar {
+    padding: 20px;
+  }
+}
+
 /* Publications & Activities strip */
 .split-grid {
   display: grid;
@@ -1399,6 +1416,7 @@ a {
   .carousel-controls,
   .card-link,
   .cv-actions,
+  .exp-letter-bar .btn-primary,
   .demo-form-panel,
   .skip-link {
     display: none !important;

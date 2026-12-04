@@ -540,6 +540,25 @@ export function App() {
               </article>
             ))}
           </div>
+
+          <div className="exp-letter-bar">
+            <div>
+              <span className="case-block-label">Employment Verification</span>
+              <p className="case-block-text">
+                Standard Chartered Global Business Services Pvt. Ltd. — Relieving Letter cum
+                Certificate of Employment (24 July 2025 – 23 July 2026)
+              </p>
+            </div>
+
+            <a
+              href="./Saurav_Sahani_Experience_Letter.pdf"
+              target="_blank"
+              rel="noreferrer noopener"
+              className="btn-primary"
+            >
+              View Experience Letter (PDF) &rarr;
+            </a>
+          </div>
         </section>
 
         {/* 7. ABOUT & SKILLS */}
